@@ -1,0 +1,62 @@
+{
+    "timestamp": "2026-02-05 23:04:38",
+    "hostname": "DESKTOP-446TC1U",
+    "ip_address": "192.168.56.1",
+    "username": "aan",
+    "ram": [
+        {
+            "slot": "Bottom - Slot 1 (top)",
+            "bank": "BANK 0",
+            "manufacturer": "Samsung",
+            "capacity_gb": 8.0,
+            "speed_mhz": 2400,
+            "part_number": "M471A1K43CB1-CRC    "
+        },
+        {
+            "slot": "Bottom - Slot 2 (under)",
+            "bank": "BANK 2",
+            "manufacturer": "Samsung",
+            "capacity_gb": 8.0,
+            "speed_mhz": 2400,
+            "part_number": "M471A1K43CB1-CRC    "
+        }
+    ],
+    "cpu": [
+        {
+            "name": "Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz",
+            "cores": 4,
+            "logical_processors": 8
+        }
+    ],
+    "storage": [
+        {
+            "model": "TEAM TM8FP6512G",
+            "type": "Fixed hard disk media",
+            "size_gb": 476.94,
+            "status": "OK"
+        },
+        {
+            "model": "HGST HTS721010A9E630",
+            "type": "Fixed hard disk media",
+            "size_gb": 931.51,
+            "status": "OK"
+        }
+    ],
+    "motherboard": {
+        "manufacturer": "HP",
+        "product": "838F",
+        "serial": "PGRLR058JAJ0I1",
+        "version": "40.26"
+    },
+    "system": {
+        "manufacturer": "HP",
+        "model": "OMEN by HP Laptop 15-ce0xx",
+        "total_ram_gb": 15.88
+    },
+    "license": {
+        "windows_last5": "N/A",
+        "windows_oem": "N/A",
+        "office_version": "Office 16.x",
+        "office_last5": "6F7TH"
+    }
+}
